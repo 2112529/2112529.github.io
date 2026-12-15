@@ -1,0 +1,37 @@
+# Ting-Feng Zhao · Research homepage
+
+Live site at https://2112529.github.io/.
+
+A static research portfolio covering multimodal continual adaptation and video portrait matting. English summaries include Chinese explanations. The two downloadable résumés emphasize different directions.
+
+## Structure
+
+- `index.html` contains the profile, research overview, publications, education and service.
+- `research/` contains the two research notes with status and experimental scope.
+- `assets/site.css` contains responsive styles. `assets/portrait.png` is the existing personal portrait. `assets/resume-*.pdf` contains the two current résumés.
+- `scripts/check_site.py` checks HTML metadata, local links, section anchors and research-status markers. `.github/workflows/check-site.yml` runs it on pushes and pull requests.
+- `archive/template/` preserves inherited template pages and resources for reference. They are not publications or achievements of Ting-Feng Zhao and are excluded from the sitemap and crawler indexing. Original template history remains in Git.
+- Old personal entry URLs redirect to the refreshed homepage.
+
+## Local preview and checks
+
+```bash
+python3 scripts/check_site.py
+python3 -m http.server 8080
+```
+
+Open http://localhost:8080/. The site needs no JavaScript runtime or build process. Fonts use an optional Google Fonts stylesheet with local fallbacks.
+
+## Content maintenance
+
+Update the HTML directly. Keep accepted work separate from submissions. Attribute HiRA as an existing method. Short-run correctness checks and partial task matrices must not be described as full-benchmark improvements. When updating metrics, preserve dataset, input guidance, backbone and comparison scope.
+
+The December 2026 refresh uses the author's submitted video matting manuscript (Tables 1, 2 and 5) and recorded local HiRA/HiLoRA implementation and validation notes. No anonymous manuscript PDF, training data, private paths or checkpoints are published.
+
+The CVM survey is a published second-author paper. Personal contribution to specific survey sections is not inferred.
+
+## Deployment
+
+GitHub Pages serves the static site from the master branch root. `.nojekyll` prevents unnecessary Jekyll processing. The inherited `CNAME` pointing to the original template author's domain was removed. Do not restore it unless a personal domain and DNS are deliberately configured.
+
+Legacy template from https://github.com/yangxue0827/yangxue0827.github.io. Preserved legacy material retains its original attribution. New research content and layout were written for Ting-Feng Zhao.
