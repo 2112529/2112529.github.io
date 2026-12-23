@@ -2,13 +2,13 @@
 
 Live site at https://2112529.github.io/.
 
-A static research portfolio covering multimodal continual adaptation and video portrait matting. English summaries include Chinese explanations. The two downloadable résumés emphasize different directions.
+A static research portfolio covering multimodal continual adaptation and video portrait matting. English summaries include Chinese explanations. One downloadable Chinese CV covers both research directions.
 
 ## Structure
 
 - `index.html` contains the profile, research overview, publications, education and service.
 - `research/` contains the two research notes with status and experimental scope.
-- `assets/site.css` contains responsive styles. `assets/portrait.png` is the existing personal portrait. `assets/resume-*.pdf` contains the two current résumés.
+- `assets/site.css` contains responsive styles. `assets/portrait.png` is the existing personal portrait. `assets/resume.pdf` is the public CV for both research directions.
 - `scripts/check_site.py` checks HTML metadata, local links, section anchors and research-status markers. `.github/workflows/check-site.yml` runs it on pushes and pull requests.
 - `archive/template/` preserves inherited template pages and resources for reference. They are not publications or achievements of Ting-Feng Zhao and are excluded from the sitemap and crawler indexing. Original template history remains in Git.
 - Old personal entry URLs redirect to the refreshed homepage.

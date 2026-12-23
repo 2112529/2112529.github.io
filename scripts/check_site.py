@@ -32,6 +32,10 @@ def main():
             assert target.exists(),f'Broken local link: {p.name}: {link}'
             if u.fragment and target.suffix=='.html':
                 assert unquote(u.fragment) in docs[target].ids,f'Broken fragment: {link}'
+    downloads = [urlsplit(link).path for link in docs[ROOT / 'index.html'].links
+                 if urlsplit(link).path.lower().endswith('.pdf')]
+    assert downloads == ['assets/resume.pdf'], 'Homepage must link to one public CV'
+    assert list((ROOT / 'assets').glob('resume*.pdf')) == [ROOT / 'assets/resume.pdf'], 'Remove old CV variants'
     cl=(ROOT/'research/continual-learning.html').read_text()
     vm=(ROOT/'research/video-matting.html').read_text()
     assert 'ongoing' in cl.lower() and 'incomplete' in cl.lower()
